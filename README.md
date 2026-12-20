@@ -6,19 +6,7 @@ A third-person obstacle-course platformer built in Unreal Engine with C++ and Bl
 
 ▶️ [Watch VERTEX: Momentum Trials — C++ Third-Person Platformer Demo](https://youtu.be/DSu3BRYoXOw)
 
-## Screenshots
 
-| | | |
-|---|---|---|
-| ![Navigating hazards and obstacles](Screenshots/gameplay-1.png) | ![Collecting coins while the score increases](Screenshots/gameplay-2.png) | ![Victory screen with the final score](Screenshots/gameplay-3-victory.png) |
-| Time and score HUD | Collecting coins | Victory screen |
-
-### Code
-
-| | |
-|---|---|
-| ![Character class header](Screenshots/code-character.png) | ![Game mode with the countdown timer](Screenshots/code-game-mode.png) |
-| Character class | Game mode and countdown timer |
 
 ## Gameplay
 
